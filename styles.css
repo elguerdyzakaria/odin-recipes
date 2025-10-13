@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fafaf9;
+    color: #292524;
+    text-align: center;
+}
+
+.main-content {
+    width: 50%;
+    margin: 0 auto; 
+}
+
+h1 {
+    color: #84cc16;
+    font-family: Verdana, sans-serif;
+    font-size: 40px;
+    margin: 30px 0 55px 0;
+}
+
+.link {
+    margin-bottom: 25px;
+}
+
+ul li {
+    font-family: 'Courier New', monospace;
+    list-style: none;
+    border: 2px solid #78350f;
+    padding: 10px 0;
+}
+
+a {
+    color: #78350f;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
